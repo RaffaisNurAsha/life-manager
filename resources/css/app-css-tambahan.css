@@ -1,0 +1,21 @@
+/* Tempel di PALING BAWAH resources/css/app.css */
+:root {
+    --background: #f6f4ef;
+    --primary: #1f6f5c;
+    --primary-foreground: #ffffff;
+    --ring: #1f6f5c;
+    --sidebar: #17352c;
+    --sidebar-foreground: #dce8e2;
+    --sidebar-primary: #e8a83a;
+    --sidebar-primary-foreground: #17352c;
+    --sidebar-accent: #25503f;
+    --sidebar-accent-foreground: #ffffff;
+    --sidebar-border: #25503f;
+    --sidebar-ring: #e8a83a;
+}
+
+.dark {
+    --sidebar: #0f241d;
+    --sidebar-accent: #1b3d31;
+    --sidebar-border: #1b3d31;
+}
